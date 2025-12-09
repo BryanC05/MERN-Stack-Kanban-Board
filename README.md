@@ -1,55 +1,49 @@
-📝 MERN Stack Kanban Board
+# 📝 MERN Stack Kanban Board
+
 A full-stack project management application inspired by Trello. This application allows users to create boards, manage task lists, add cards, and reorganize tasks using a smooth drag-and-drop interface.
 
-🚀 Features
-Full Stack Architecture: Built with the MERN stack (MongoDB, Express, React, Node.js).
+## 🚀 Features
 
-Drag & Drop: Smooth, persistent drag-and-drop functionality for cards using @hello-pangea/dnd.
+  * **Full Stack Architecture:** Built with the MERN stack (MongoDB, Express, React, Node.js).
+  * **Drag & Drop:** Smooth, persistent drag-and-drop functionality for cards using `@hello-pangea/dnd`.
+  * **CRUD Operations:** Create, Read, and Delete support for both Lists and Cards.
+  * **Modern UI:** Styled with Tailwind CSS for a responsive and clean look.
+  * **Type Safety:** Built entirely with **TypeScript** for both backend and frontend.
+  * **Persistent Data:** All changes (including drag reordering) are saved instantly to MongoDB.
 
-CRUD Operations: Create, Read, and Delete support for both Lists and Cards.
+## 🛠️ Tech Stack
 
-Modern UI: Styled with Tailwind CSS for a responsive and clean look.
+**Frontend:**
 
-Type Safety: Built entirely with TypeScript for both backend and frontend.
+  * React 18 (Vite)
+  * TypeScript
+  * Tailwind CSS
+  * Axios
+  * @hello-pangea/dnd
 
-Persistent Data: All changes (including drag reordering) are saved instantly to MongoDB.
+**Backend:**
 
-🛠️ Tech Stack
-Frontend:
+  * Node.js & Express
+  * TypeScript (running via `tsx`)
+  * MongoDB (Mongoose)
+  * CORS
 
-React 18 (Vite)
+-----
 
-TypeScript
+## 📦 Installation & Setup
 
-Tailwind CSS
-
-Axios
-
-@hello-pangea/dnd
-
-Backend:
-
-Node.js & Express
-
-TypeScript (running via tsx)
-
-MongoDB (Mongoose)
-
-CORS
-
-📦 Installation & Setup
 Follow these steps to run the project locally.
 
-1. Prerequisites
-Node.js installed on your machine.
+### 1\. Prerequisites
 
-MongoDB installed locally OR a MongoDB Atlas connection string.
+  * Node.js installed on your machine.
+  * MongoDB installed locally OR a MongoDB Atlas connection string.
 
-2. Backend Setup (Server)
+### 2\. Backend Setup (Server)
+
 The server handles the API and database connections.
 
-Bash
-
+```bash
 # 1. Navigate to the server folder
 cd server
 
@@ -62,13 +56,15 @@ npm install
 
 # 4. Start the Server
 npx tsx watch server.ts
-The server will start on http://localhost:5000.
+```
 
-3. Frontend Setup (Client)
+*The server will start on **http://localhost:5000**.*
+
+### 3\. Frontend Setup (Client)
+
 The client is the React application.
 
-Bash
-
+```bash
 # 1. Open a new terminal and navigate to the client folder
 cd client
 
@@ -77,11 +73,15 @@ npm install
 
 # 3. Start the Vite Dev Server
 npm run dev
-The app will run on http://localhost:5173.
+```
 
-📂 Project Structure
-Plaintext
+*The app will run on **http://localhost:5173**.*
 
+-----
+
+## 📂 Project Structure
+
+```text
 ├── client/                 # React Frontend
 │   ├── src/
 │   │   ├── components/     # UI Components (KanbanBoard.tsx)
@@ -95,13 +95,12 @@ Plaintext
     ├── routes/             # API Routes
     ├── server.ts           # Server entry point
     └── package.json
-🎮 How to Use
-Open the App: Go to http://localhost:5173.
+```
 
-Create Lists: Click "+ Add another list" to create columns (e.g., "To Do", "Doing", "Done").
+## 🎮 How to Use
 
-Add Cards: Click "+ Add a card" inside any list to create tasks.
-
-Drag & Drop: Drag cards between lists or reorder them within the same list. The new order is automatically saved.
-
-Delete: Hover over a card to see the X button to delete it, or click the X next to a list title to remove the entire list.
+1.  **Open the App:** Go to `http://localhost:5173`.
+2.  **Create Lists:** Click "+ Add another list" to create columns (e.g., "To Do", "Doing", "Done").
+3.  **Add Cards:** Click "+ Add a card" inside any list to create tasks.
+4.  **Drag & Drop:** Drag cards between lists or reorder them within the same list. The new order is automatically saved.
+5.  **Delete:** Hover over a card to see the **X** button to delete it, or click the **X** next to a list title to remove the entire list.
